@@ -1,0 +1,32 @@
+PENSAMIENTO COMPUTACIONAL
+
+Abstracción:
+¿Qué se solicita finalmente? 
+El programa debe retornar:
+{:ok, "Acceso concedido"} cuando el usuario pueda ingresar correctamente.
+{:error, mensaje} cuando alguna condición no se cumpla, indicando claramente el motivo del rechazo.
+                       
+¿Qué información es relevante dado el problema anterior?
+El programa debe evaluar las siguientes condiciones:
+Si el usuario no posee credenciales válidas, el sistema debe impedir el acceso.
+Si el usuario es menor de edad, debe mostrarse un mensaje informativo indicando restricción por edad.
+Si el número de intentos fallidos es mayor o igual a 3, la cuenta debe considerarse bloqueada.
+En caso de que todas las condiciones sean correctas, el acceso debe concederse.
+
+¿Cómo se agrupa la información relevante?
+El sistema debe recibir como datos de entrada:
+El nombre del usuario.
+La edad del usuario.
+Un indicador que determine si posee credenciales válidas (valor lógico).
+El número de intentos fallidos registrados previamente.
+
+
+¿Qué funcionalidades se solicitan?
+
+
+Descomposición: (Model)
+¿Cómo se distribuyen las funcionalidades?
+¿Qué debo hacer para probar las funcionalidades?
+Reconocimiento de patrones:
+¿Qué puedo reutilizar de la solución de otros problemas?
+Codificación: (Proyect)
